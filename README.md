@@ -30,6 +30,207 @@ Founder of **Discover Talent** and creator of technology-driven educational solu
 | **📺 Video Tutorials** | Full-length masterclasses & live analytics marathons | [Watch on YouTube](https://youtube.com/@DiscoverTalent143) |
 | **🌐 Learning Portal** | Free templates, certificates & interactive resources | [Visit Website](https://discover-talent-presents.com) |
 
+<!-- 1. FLOATING VERTICAL SOCIAL SHARE PANE (Shares the exact active blog URL) -->
+<style>
+  .dt-share-pane {
+    position: fixed;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 9999;
+    background: #ffffff;
+    padding: 10px 8px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e5e7eb;
+  }
+  .dt-share-label {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #4b5563;
+    text-align: center;
+    margin-bottom: 2px;
+  }
+  .dt-share-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.18s ease, opacity 0.18s ease;
+  }
+  .dt-share-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    opacity: 0.92;
+  }
+  .dt-li { background: #0A66C2; }
+  .dt-wa { background: #25D366; }
+  .dt-x  { background: #111827; }
+  .dt-fb { background: #1877F2; }
+  .dt-cp { background: #4B5563; }
+
+  /* Mobile: Dock cleanly at bottom so text isn't covered */
+  @media (max-width: 900px) {
+    .dt-share-pane {
+      left: 50%;
+      top: auto;
+      bottom: 12px;
+      transform: translateX(-50%);
+      flex-direction: row;
+      align-items: center;
+      padding: 8px 14px;
+    }
+    .dt-share-label { margin-bottom: 0; margin-right: 4px; }
+  }
+
+  /* 2. EMBEDDED DYNAMIC ECOSYSTEM BUTTONS GRID */
+  .dt-ecosystem-box {
+    margin: 36px 0;
+    padding: 24px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #bb1919; /* BBC editorial accent */
+    border-radius: 10px;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  .dt-ecosystem-title {
+    margin: 0 0 6px 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: #111827;
+  }
+  .dt-ecosystem-sub {
+    margin: 0 0 18px 0;
+    font-size: 13.5px;
+    color: #4b5563;
+  }
+  .dt-btn-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .dt-dyn-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 14px;
+    background: #ffffff;
+    color: #1f2937;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  }
+  .dt-dyn-btn:hover {
+    background: #bb1919;
+    color: #ffffff;
+    border-color: #bb1919;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(187, 25, 25, 0.22);
+  }
+  .dt-dyn-btn.dt-highlight {
+    background: #111827;
+    color: #ffffff;
+    border-color: #111827;
+  }
+  .dt-dyn-btn.dt-highlight:hover {
+    background: #bb1919;
+    border-color: #bb1919;
+  }
+</style>
+
+<!-- Floating Vertical Share Bar -->
+<aside class="dt-share-pane" aria-label="Share this blog post">
+  <span class="dt-share-label">Share</span>
+  <button class="dt-share-btn dt-li" onclick="dtShare('linkedin')" title="Share on LinkedIn">in</button>
+  <button class="dt-share-btn dt-wa" onclick="dtShare('whatsapp')" title="Share on WhatsApp">WA</button>
+  <button class="dt-share-btn dt-x"  onclick="dtShare('x')" title="Share on X">𝕏</button>
+  <button class="dt-share-btn dt-fb" onclick="dtShare('facebook')" title="Share on Facebook">f</button>
+  <button class="dt-share-btn dt-cp" id="dtCopyBtn" onclick="dtShare('copy')" title="Copy Blog Link">🔗</button>
+</aside>
+
+<!-- Embedded Dynamic Buttons (All 19 Unique URLs Included) -->
+<section class="dt-ecosystem-box" aria-label="Discover Talent Official Links">
+  <h3 class="dt-ecosystem-title">Explore Discover Talent™ Platforms, Courses &amp; Tools</h3>
+  <p class="dt-ecosystem-sub">Connect across our learning portals, live masterclasses, tools, and official communities:</p>
+  
+  <div class="dt-btn-grid">
+    <!-- Websites & Tools -->
+    <a class="dt-dyn-btn dt-highlight" href="https://discover-talent-presents.com/" target="_blank" rel="noopener">🌐 Discover Talent Presents</a>
+    <a class="dt-dyn-btn dt-highlight" href="https://discovertalent.co.in/" target="_blank" rel="noopener">🏢 DiscoverTalent.co.in</a>
+    <a class="dt-dyn-btn dt-highlight" href="https://excel-data-cleaner-for-you.streamlit.app/" target="_blank" rel="noopener">🧹 Excel Data Cleaner App</a>
+    <a class="dt-dyn-btn" href="https://www.udemy.com/course/excel-for-5s-supply-chain-audit-tracker" target="_blank" rel="noopener">🎓 5S Supply Chain Audit Course</a>
+    <a class="dt-dyn-btn" href="https://github.com/DiscoverTalent" target="_blank" rel="noopener">💻 GitHub Repositories</a>
+
+    <!-- Video, Audio & Newsletter -->
+    <a class="dt-dyn-btn" href="https://www.youtube.com/@DiscoverTalent143?sub_confirmation=1" target="_blank" rel="noopener">▶️ Subscribe on YouTube</a>
+    <a class="dt-dyn-btn" href="https://www.linkedin.com/newsletters/the-ai-analytics-playbook-6928789368413253632/" target="_blank" rel="noopener">📰 The AI Analytics Playbook</a>
+    <a class="dt-dyn-btn" href="https://music.amazon.com/podcasts/9ec7751c-d3b2-4b24-af37-79cf875ae943/discover-talent-presents-audio" target="_blank" rel="noopener">🎧 Amazon Music Podcast</a>
+    <a class="dt-dyn-btn" href="https://discover-talent-presents.creator-spring.com/" target="_blank" rel="noopener">👕 Official Merch Store</a>
+
+    <!-- Socials & Communities -->
+    <a class="dt-dyn-btn" href="https://www.linkedin.com/company/discover-talent-presents" target="_blank" rel="noopener">💼 LinkedIn Company Page</a>
+    <a class="dt-dyn-btn" href="https://www.linkedin.com/groups/12627433/" target="_blank" rel="noopener">👥 LinkedIn Community Group</a>
+    <a class="dt-dyn-btn" href="https://www.instagram.com/discovertalent143/" target="_blank" rel="noopener">📸 Instagram (@discovertalent143)</a>
+    <a class="dt-dyn-btn" href="https://www.threads.com/@discovertalent143" target="_blank" rel="noopener">🧵 Threads (@discovertalent143)</a>
+    <a class="dt-dyn-btn" href="https://in.pinterest.com/DiscoverTalent143/" target="_blank" rel="noopener">📌 Pinterest</a>
+    <a class="dt-dyn-btn" href="https://discovertalent.quora.com/" target="_blank" rel="noopener">❓ Quora Space</a>
+    <a class="dt-dyn-btn" href="https://www.quora.com/profile/Discover-Talent-Presents-1" target="_blank" rel="noopener">✍️ Quora Official Profile</a>
+    <a class="dt-dyn-btn" href="https://profile.google/@discovertalent143" target="_blank" rel="noopener">🔎 Google Profile</a>
+
+    <!-- Verified Directories & Reviews -->
+    <a class="dt-dyn-btn" href="https://www.justdial.com/Mumbai/Discover-Talent-Vidya-Vihar-East/022PXX22-XX22-221017140502-X9Q6_BZDET" target="_blank" rel="noopener">📍 Justdial Mumbai Listing</a>
+    <a class="dt-dyn-btn" href="https://g.page/r/CfAeTI_4tqbyEBE/review" target="_blank" rel="noopener">⭐ Review Us on Google</a>
+  </div>
+</section>
+
+<script>
+  function dtShare(platform) {
+    // Dynamically captures the exact current blog post URL and title
+    const pageUrl = encodeURIComponent(window.location.href);
+    const pageTitle = encodeURIComponent(document.title);
+    let shareUrl = '';
+
+    switch (platform) {
+      case 'linkedin':
+        shareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${pageUrl}`;
+        break;
+      case 'whatsapp':
+        shareUrl = `https://api.whatsapp.com/send?text=${pageTitle}%20-%20${pageUrl}`;
+        break;
+      case 'x':
+        shareUrl = `https://twitter.com/intent/tweet?url=${pageUrl}&text=${pageTitle}`;
+        break;
+      case 'facebook':
+        shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${pageUrl}`;
+        break;
+      case 'copy':
+        navigator.clipboard.writeText(window.location.href).then(() => {
+          const btn = document.getElementById('dtCopyBtn');
+          btn.textContent = '✓';
+          setTimeout(() => { btn.textContent = '🔗'; }, 1800);
+        });
+        return;
+    }
+    window.open(shareUrl, '_blank', 'noopener,noreferrer,width=600,height=550');
+  }
+</script>
 ---
 
 ## 💻 Tech Stack
