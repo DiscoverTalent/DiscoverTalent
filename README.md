@@ -37,7 +37,7 @@ Founder of **Discover Talent** and creator of technology-driven educational solu
 | **📊 Excel Practice Hub** | Open-source datasets, dashboards & templates | [Explore GitHub Repo](https://github.com/DiscoverTalent/Excel) |
 | **🧹 Excel Data Cleaner** | Free browser-based automated data cleaning tool | [Launch Streamlit App](https://excel-data-cleaner-for-you.streamlit.app/) |
 | **🎓 5S Supply Chain Audit Course** | Practical Excel audit tracker course on Udemy | [Enroll on Udemy](https://www.udemy.com/course/excel-for-5s-supply-chain-audit-tracker) |
-| **👕 Official Merch Store** | Apparel & creator gear for analytics learners | [Visit Creator Spring](https://discover-talent-presents.creator-spring.com/) |
+| **🛍️ Official Merch Store** | Apparel & creator gear for analytics learners | [Visit Amaze Commerce](https://app.amazecommerce.com/shop/discover-talent) |
 
 ---
 
@@ -111,4 +111,5 @@ Founder of **Discover Talent** and creator of technology-driven educational solu
 ![Profile Views](https://komarev.com/ghpvc/?username=DiscoverTalent&style=for-the-badge&color=0077B5)
 
 ## 💰 Support My Work
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/DiscoverTalent143)
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/discovertalent)
+[![Amaze Commerce](https://img.shields.io/badge/Amaze_Commerce-Official_Store-111111?style=for-the-badge&logo=shopify&logoColor=white)](https://app.amazecommerce.com/shop/discover-talent)
