@@ -95,13 +95,9 @@ Founder of **Discover Talent** and creator of technology-driven educational solu
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=DiscoverTalent&theme=one_dark_pro&hide_border=false)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DiscoverTalent&theme=one_dark_pro&show_icons=true&hide_border=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DiscoverTalent&theme=one_dark_pro&layout=compact&hide_border=false)
 
 ### ✍️ Random Dev Quote
 ![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
